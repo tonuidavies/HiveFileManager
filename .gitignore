@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# hive-storage native build output
+modules/hive-storage/android/build/
+modules/hive-storage/android/.gradle/
