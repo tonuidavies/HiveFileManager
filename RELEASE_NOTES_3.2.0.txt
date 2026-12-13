@@ -1,0 +1,609 @@
+<en-US>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-US>
+<en-AU>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-AU>
+<en-CA>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-CA>
+<en-GB>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-GB>
+<en-IN>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-IN>
+<en-SG>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-SG>
+<en-ZA>
+• New clean Home screen with a side menu for every tool
+• Duplicate finder right on the Home screen
+• Watch 2 short ads to go ad-free for 20 minutes
+• Now available in 99 languages
+• Faster and more stable
+</en-ZA>
+<af>
+• Nuwe, skoon tuisskerm met 'n kieslys vir elke hulpmiddel
+• Duplikaatsoeker reg op die tuisskerm
+• Kyk 2 kort advertensies vir 20 minute sonder advertensies
+• Nou beskikbaar in 99 tale
+• Vinniger en stabieler
+</af>
+<sq>
+• Ekran kryesor i ri dhe i pastër me menu për çdo mjet
+• Gjetësi i dublikatave direkt në ekranin kryesor
+• Shiko 2 reklama të shkurtra për 20 minuta pa reklama
+• Tani në 99 gjuhë
+• Më i shpejtë dhe më i qëndrueshëm
+</sq>
+<am>
+• አዲስ ንጹህ መነሻ ገጽ ከሁሉም መሳሪያዎች ምናሌ ጋር
+• ተደጋጋሚ ፋይሎች ፈላጊ በመነሻ ገጹ ላይ
+• 2 አጭር ማስታወቂያዎችን ይመልከቱ እና 20 ደቂቃ ያለ ማስታወቂያ ይጠቀሙ
+• አሁን በ99 ቋንቋዎች
+• ፈጣን እና የተረጋጋ
+</am>
+<ar>
+• شاشة رئيسية جديدة وأنيقة مع قائمة جانبية لكل الأدوات
+• أداة البحث عن الملفات المكررة مباشرة في الشاشة الرئيسية
+• شاهد إعلانين قصيرين لتستمتع بـ 20 دقيقة بدون إعلانات
+• متوفر الآن بـ 99 لغة
+• أسرع وأكثر استقرارًا
+</ar>
+<hy-AM>
+• Նոր մաքուր գլխավոր էկրան՝ բոլոր գործիքների ընտրացանկով
+• Կրկնօրինակների որոնիչը հենց գլխավոր էկրանին
+• Դիտեք 2 կարճ գովազդ և 20 րոպե օգտվեք առանց գովազդի
+• Այժմ 99 լեզուներով
+• Ավելի արագ և կայուն
+</hy-AM>
+<az-AZ>
+• Hər alət üçün yan menyu ilə yeni, təmiz əsas ekran
+• Dublikat axtarışı birbaşa əsas ekranda
+• 2 qısa reklam izləyin, 20 dəqiqə reklamsız istifadə edin
+• İndi 99 dildə
+• Daha sürətli və stabil
+</az-AZ>
+<bn-BD>
+• প্রতিটি টুলের জন্য সাইড মেনুসহ নতুন পরিচ্ছন্ন হোম স্ক্রিন
+• হোম স্ক্রিনেই ডুপ্লিকেট ফাইল খোঁজার টুল
+• ২টি ছোট বিজ্ঞাপন দেখে ২০ মিনিট বিজ্ঞাপনমুক্ত থাকুন
+• এখন ৯৯টি ভাষায়
+• আরও দ্রুত ও স্থিতিশীল
+</bn-BD>
+<eu-ES>
+• Hasierako pantaila berri eta garbia, tresna guztietarako menuarekin
+• Bikoiztuen bilatzailea hasierako pantailan bertan
+• Ikusi 2 iragarki labur eta izan 20 minutu iragarkirik gabe
+• Orain 99 hizkuntzatan
+• Azkarragoa eta egonkorragoa
+</eu-ES>
+<be>
+• Новы чысты галоўны экран з бакавым меню для ўсіх інструментаў
+• Пошук дублікатаў прама на галоўным экране
+• Паглядзіце 2 кароткія рэкламы і карыстайцеся 20 хвілін без рэкламы
+• Цяпер на 99 мовах
+• Хутчэй і стабільней
+</be>
+<bg>
+• Нов изчистен начален екран със странично меню за всеки инструмент
+• Търсене на дубликати директно от началния екран
+• Гледайте 2 кратки реклами и ползвайте 20 минути без реклами
+• Вече на 99 езика
+• По-бързо и по-стабилно
+</bg>
+<my-MM>
+• ကိရိယာတိုင်းအတွက် ဘေးမီနူးပါသော ပင်မစခရင်အသစ်
+• ပင်မစခရင်ပေါ်တွင် ထပ်နေသောဖိုင်ရှာဖွေစနစ်
+• ကြော်ငြာတို 2 ခုကြည့်ပြီး မိနစ် 20 ကြော်ငြာမဲ့သုံးပါ
+• ယခု ဘာသာစကား 99 မျိုးဖြင့်
+• ပိုမြန်ပြီး ပိုတည်ငြိမ်
+</my-MM>
+<ca>
+• Nova pantalla d'inici neta amb un menú lateral per a cada eina
+• Cercador de duplicats a la mateixa pantalla d'inici
+• Mira 2 anuncis curts i gaudeix de 20 minuts sense anuncis
+• Ara en 99 idiomes
+• Més ràpida i estable
+</ca>
+<zh-HK>
+• 全新簡潔主畫面，所有工具都在側邊選單
+• 主畫面直接使用重複檔案搜尋
+• 觀看 2 則短廣告即可享 20 分鐘無廣告
+• 現已支援 99 種語言
+• 更快、更穩定
+</zh-HK>
+<zh-CN>
+• 全新简洁主屏幕，所有工具都在侧边菜单
+• 主屏幕直接使用重复文件查找
+• 观看 2 个短广告即可享受 20 分钟无广告
+• 现已支持 99 种语言
+• 更快、更稳定
+</zh-CN>
+<zh-TW>
+• 全新簡潔主畫面，所有工具都在側邊選單
+• 主畫面直接使用重複檔案搜尋
+• 觀看 2 則短廣告即可享 20 分鐘無廣告
+• 現已支援 99 種語言
+• 更快、更穩定
+</zh-TW>
+<hr>
+• Novi čisti početni zaslon s bočnim izbornikom za svaki alat
+• Traženje duplikata izravno na početnom zaslonu
+• Pogledajte 2 kratka oglasa za 20 minuta bez oglasa
+• Sada na 99 jezika
+• Brže i stabilnije
+</hr>
+<cs-CZ>
+• Nová přehledná domovská obrazovka s bočním menu pro všechny nástroje
+• Vyhledávání duplikátů přímo na domovské obrazovce
+• Podívejte se na 2 krátké reklamy a mějte 20 minut bez reklam
+• Nyní v 99 jazycích
+• Rychlejší a stabilnější
+</cs-CZ>
+<da-DK>
+• Ny, ren startskærm med en sidemenu til alle værktøjer
+• Find dubletter direkte fra startskærmen
+• Se 2 korte annoncer og få 20 minutter uden annoncer
+• Nu på 99 sprog
+• Hurtigere og mere stabil
+</da-DK>
+<nl-NL>
+• Nieuw, overzichtelijk startscherm met een zijmenu voor elke tool
+• Dubbele bestanden zoeken direct vanaf het startscherm
+• Bekijk 2 korte advertenties voor 20 minuten zonder advertenties
+• Nu in 99 talen
+• Sneller en stabieler
+</nl-NL>
+<et>
+• Uus puhas avakuva koos külgmenüüga kõigile tööriistadele
+• Duplikaatide otsija otse avakuval
+• Vaadake 2 lühikest reklaami ja kasutage 20 minutit reklaamivabalt
+• Nüüd 99 keeles
+• Kiirem ja stabiilsem
+</et>
+<fil>
+• Bagong malinis na Home screen na may side menu para sa bawat tool
+• Duplicate finder mismo sa Home screen
+• Manood ng 2 maikling ad para sa 20 minutong walang ad
+• Available na sa 99 na wika
+• Mas mabilis at mas stable
+</fil>
+<fi-FI>
+• Uusi selkeä aloitusnäyttö ja sivuvalikko kaikille työkaluille
+• Kaksoiskappaleiden haku suoraan aloitusnäytöllä
+• Katso 2 lyhyttä mainosta ja käytä 20 minuuttia ilman mainoksia
+• Nyt 99 kielellä
+• Nopeampi ja vakaampi
+</fi-FI>
+<fr-CA>
+• Nouvel écran d'accueil épuré avec un menu latéral pour chaque outil
+• Recherche de doublons directement sur l'écran d'accueil
+• Regardez 2 courtes pubs pour profiter de 20 minutes sans pub
+• Disponible en 99 langues
+• Plus rapide et plus stable
+</fr-CA>
+<fr-FR>
+• Nouvel écran d'accueil épuré avec un menu latéral pour chaque outil
+• Recherche de doublons directement sur l'écran d'accueil
+• Regardez 2 courtes pubs pour profiter de 20 minutes sans pub
+• Disponible en 99 langues
+• Plus rapide et plus stable
+</fr-FR>
+<gl-ES>
+• Nova pantalla de inicio limpa cun menú lateral para cada ferramenta
+• Buscador de duplicados na mesma pantalla de inicio
+• Mira 2 anuncios curtos e goza de 20 minutos sen anuncios
+• Agora en 99 idiomas
+• Máis rápida e estable
+</gl-ES>
+<ka-GE>
+• ახალი სუფთა მთავარი ეკრანი გვერდითი მენიუთი ყველა ხელსაწყოსთვის
+• დუბლიკატების ძიება პირდაპირ მთავარ ეკრანზე
+• უყურეთ 2 მოკლე რეკლამას და ისარგებლეთ 20 წუთი რეკლამის გარეშე
+• ახლა 99 ენაზე
+• უფრო სწრაფი და სტაბილური
+</ka-GE>
+<de-DE>
+• Neuer, aufgeräumter Startbildschirm mit Seitenmenü für alle Tools
+• Duplikatsuche direkt auf dem Startbildschirm
+• 2 kurze Anzeigen ansehen und 20 Minuten werbefrei nutzen
+• Jetzt in 99 Sprachen
+• Schneller und stabiler
+</de-DE>
+<el-GR>
+• Νέα καθαρή αρχική οθόνη με πλαϊνό μενού για κάθε εργαλείο
+• Εύρεση διπλότυπων απευθείας στην αρχική οθόνη
+• Δείτε 2 σύντομες διαφημίσεις για 20 λεπτά χωρίς διαφημίσεις
+• Τώρα σε 99 γλώσσες
+• Πιο γρήγορο και σταθερό
+</el-GR>
+<gu>
+• દરેક ટૂલ માટે સાઇડ મેનૂ સાથે નવી સ્વચ્છ હોમ સ્ક્રીન
+• હોમ સ્ક્રીન પર જ ડુપ્લિકેટ ફાઇલ શોધક
+• 2 ટૂંકી જાહેરાતો જુઓ અને 20 મિનિટ જાહેરાત-મુક્ત રહો
+• હવે 99 ભાષાઓમાં
+• વધુ ઝડપી અને સ્થિર
+</gu>
+<iw-IL>
+• מסך בית חדש ונקי עם תפריט צד לכל הכלים
+• איתור קבצים כפולים ישירות ממסך הבית
+• צפו ב-2 מודעות קצרות ותיהנו מ-20 דקות ללא מודעות
+• זמין עכשיו ב-99 שפות
+• מהיר ויציב יותר
+</iw-IL>
+<hi-IN>
+• हर टूल के लिए साइड मेन्यू के साथ नई साफ़ होम स्क्रीन
+• होम स्क्रीन पर ही डुप्लिकेट फ़ाइल फ़ाइंडर
+• 2 छोटे विज्ञापन देखें और 20 मिनट विज्ञापन-मुक्त रहें
+• अब 99 भाषाओं में
+• पहले से तेज़ और ज़्यादा स्थिर
+</hi-IN>
+<hu-HU>
+• Új, letisztult kezdőképernyő oldalsó menüvel minden eszközhöz
+• Duplikátumkereső közvetlenül a kezdőképernyőn
+• Nézz meg 2 rövid hirdetést, és használd 20 percig reklám nélkül
+• Már 99 nyelven
+• Gyorsabb és stabilabb
+</hu-HU>
+<is-IS>
+• Nýr hreinn heimaskjár með hliðarvalmynd fyrir öll verkfæri
+• Leit að tvítökum beint á heimaskjánum
+• Horfðu á 2 stuttar auglýsingar og fáðu 20 mínútur án auglýsinga
+• Nú á 99 tungumálum
+• Hraðara og stöðugra
+</is-IS>
+<id>
+• Layar Beranda baru yang rapi dengan menu samping untuk setiap alat
+• Pencari file duplikat langsung di layar Beranda
+• Tonton 2 iklan singkat untuk bebas iklan selama 20 menit
+• Kini tersedia dalam 99 bahasa
+• Lebih cepat dan stabil
+</id>
+<it-IT>
+• Nuova schermata Home pulita con menu laterale per ogni strumento
+• Ricerca duplicati direttamente dalla Home
+• Guarda 2 brevi annunci per 20 minuti senza pubblicità
+• Ora in 99 lingue
+• Più veloce e stabile
+</it-IT>
+<ja-JP>
+• すべてのツールにアクセスできるサイドメニュー付きの新しいホーム画面
+• ホーム画面から重複ファイルを検索
+• 短い広告を 2 本視聴で 20 分間広告なし
+• 99 言語に対応
+• より速く、より安定
+</ja-JP>
+<kn-IN>
+• ಪ್ರತಿ ಟೂಲ್‌ಗೆ ಸೈಡ್ ಮೆನು ಇರುವ ಹೊಸ ಸ್ವಚ್ಛ ಹೋಮ್ ಸ್ಕ್ರೀನ್
+• ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲೇ ನಕಲಿ ಫೈಲ್ ಹುಡುಕಾಟ
+• 2 ಚಿಕ್ಕ ಜಾಹೀರಾತುಗಳನ್ನು ನೋಡಿ 20 ನಿಮಿಷ ಜಾಹೀರಾತು-ರಹಿತವಾಗಿ ಬಳಸಿ
+• ಈಗ 99 ಭಾಷೆಗಳಲ್ಲಿ
+• ಇನ್ನಷ್ಟು ವೇಗ ಮತ್ತು ಸ್ಥಿರ
+</kn-IN>
+<kk>
+• Әр құралға арналған бүйір мәзірі бар жаңа таза басты экран
+• Көшірмелерді іздеу тікелей басты экранда
+• 2 қысқа жарнама көріп, 20 минут жарнамасыз пайдаланыңыз
+• Енді 99 тілде
+• Жылдамырақ әрі тұрақтырақ
+</kk>
+<km-KH>
+• អេក្រង់ដើមថ្មីស្អាត ជាមួយម៉ឺនុយចំហៀងសម្រាប់ឧបករណ៍ទាំងអស់
+• ការស្វែងរកឯកសារស្ទួននៅលើអេក្រង់ដើមផ្ទាល់
+• មើលពាណិជ្ជកម្មខ្លី 2 ដើម្បីប្រើ 20 នាទីដោយគ្មានពាណិជ្ជកម្ម
+• ឥឡូវមាន 99 ភាសា
+• លឿន និងមានស្ថេរភាពជាងមុន
+</km-KH>
+<ko-KR>
+• 모든 도구를 담은 사이드 메뉴와 새롭고 깔끔한 홈 화면
+• 홈 화면에서 바로 중복 파일 찾기
+• 짧은 광고 2개를 보고 20분 동안 광고 없이 사용
+• 이제 99개 언어 지원
+• 더 빠르고 안정적
+</ko-KR>
+<ky-KG>
+• Ар бир курал үчүн каптал менюсу бар жаңы таза башкы экран
+• Дубликаттарды издөө түз эле башкы экранда
+• 2 кыска жарнама көрүп, 20 мүнөт жарнамасыз колдонуңуз
+• Эми 99 тилде
+• Ылдамыраак жана туруктуураак
+</ky-KG>
+<lo-LA>
+• ໜ້າຫຼັກໃໝ່ທີ່ສະອາດ ພ້ອມເມນູຂ້າງສຳລັບທຸກເຄື່ອງມື
+• ຄົ້ນຫາໄຟລ໌ຊ້ຳໄດ້ຈາກໜ້າຫຼັກ
+• ເບິ່ງໂຄສະນາສັ້ນ 2 ອັນ ເພື່ອໃຊ້ 20 ນາທີໂດຍບໍ່ມີໂຄສະນາ
+• ຕອນນີ້ມີ 99 ພາສາ
+• ໄວ ແລະ ໝັ້ນຄົງກວ່າເກົ່າ
+</lo-LA>
+<lv>
+• Jauns, tīrs sākuma ekrāns ar sānu izvēlni visiem rīkiem
+• Dublikātu meklētājs tieši sākuma ekrānā
+• Noskatieties 2 īsas reklāmas un izmantojiet 20 minūtes bez reklāmām
+• Tagad 99 valodās
+• Ātrāka un stabilāka
+</lv>
+<lt>
+• Naujas tvarkingas pradžios ekranas su šoniniu meniu visiems įrankiams
+• Dublikatų paieška tiesiai pradžios ekrane
+• Peržiūrėkite 2 trumpas reklamas ir naudokitės 20 minučių be reklamų
+• Dabar 99 kalbomis
+• Greitesnė ir stabilesnė
+</lt>
+<mk-MK>
+• Нов чист почетен екран со странично мени за секоја алатка
+• Пребарување дупликати директно на почетниот екран
+• Погледнете 2 кратки реклами за 20 минути без реклами
+• Сега на 99 јазици
+• Побрзо и постабилно
+</mk-MK>
+<ms-MY>
+• Skrin Utama baharu yang kemas dengan menu sisi untuk setiap alat
+• Pencari fail pendua terus di skrin Utama
+• Tonton 2 iklan pendek untuk 20 minit tanpa iklan
+• Kini dalam 99 bahasa
+• Lebih pantas dan stabil
+</ms-MY>
+<ms>
+• Skrin Utama baharu yang kemas dengan menu sisi untuk setiap alat
+• Pencari fail pendua terus di skrin Utama
+• Tonton 2 iklan pendek untuk 20 minit tanpa iklan
+• Kini dalam 99 bahasa
+• Lebih pantas dan stabil
+</ms>
+<ml-IN>
+• എല്ലാ ടൂളുകൾക്കും സൈഡ് മെനുവുള്ള പുതിയ വൃത്തിയുള്ള ഹോം സ്ക്രീൻ
+• ഹോം സ്ക്രീനിൽ തന്നെ ഡ്യൂപ്ലിക്കേറ്റ് ഫയൽ ഫൈൻഡർ
+• 2 ചെറിയ പരസ്യങ്ങൾ കണ്ട് 20 മിനിറ്റ് പരസ്യമില്ലാതെ ഉപയോഗിക്കൂ
+• ഇപ്പോൾ 99 ഭാഷകളിൽ
+• കൂടുതൽ വേഗവും സ്ഥിരതയും
+</ml-IN>
+<mr-IN>
+• प्रत्येक साधनासाठी साइड मेनूसह नवीन स्वच्छ होम स्क्रीन
+• होम स्क्रीनवरच डुप्लिकेट फाइल शोधक
+• 2 छोट्या जाहिराती पाहा आणि 20 मिनिटे जाहिरातमुक्त वापरा
+• आता 99 भाषांमध्ये
+• अधिक वेगवान आणि स्थिर
+</mr-IN>
+<mn-MN>
+• Бүх хэрэгслийн хажуугийн цэстэй шинэ цэвэрхэн нүүр дэлгэц
+• Давхардсан файл хайгч нүүр дэлгэц дээр
+• 2 богино зар үзээд 20 минут заргүй ашиглаарай
+• Одоо 99 хэлээр
+• Илүү хурдан, тогтвортой
+</mn-MN>
+<ne-NP>
+• हरेक उपकरणका लागि साइड मेनुसहित नयाँ सफा होम स्क्रिन
+• होम स्क्रिनमै डुप्लिकेट फाइल खोजकर्ता
+• २ वटा छोटा विज्ञापन हेरेर २० मिनेट विज्ञापनरहित चलाउनुहोस्
+• अब ९९ भाषामा
+• अझ छिटो र स्थिर
+</ne-NP>
+<no-NO>
+• Ny, ryddig startskjerm med sidemeny for alle verktøy
+• Finn duplikater rett fra startskjermen
+• Se 2 korte annonser og få 20 minutter uten annonser
+• Nå på 99 språk
+• Raskere og mer stabil
+</no-NO>
+<fa>
+• صفحهٔ اصلی جدید و مرتب با منوی کناری برای همهٔ ابزارها
+• یابندهٔ فایل‌های تکراری مستقیم در صفحهٔ اصلی
+• ۲ تبلیغ کوتاه ببینید و ۲۰ دقیقه بدون تبلیغ استفاده کنید
+• اکنون به ۹۹ زبان
+• سریع‌تر و پایدارتر
+</fa>
+<fa-AE>
+• صفحهٔ اصلی جدید و مرتب با منوی کناری برای همهٔ ابزارها
+• یابندهٔ فایل‌های تکراری مستقیم در صفحهٔ اصلی
+• ۲ تبلیغ کوتاه ببینید و ۲۰ دقیقه بدون تبلیغ استفاده کنید
+• اکنون به ۹۹ زبان
+• سریع‌تر و پایدارتر
+</fa-AE>
+<fa-AF>
+• صفحهٔ اصلی جدید و مرتب با منوی کناری برای همهٔ ابزارها
+• یابندهٔ فایل‌های تکراری مستقیم در صفحهٔ اصلی
+• ۲ تبلیغ کوتاه ببینید و ۲۰ دقیقه بدون تبلیغ استفاده کنید
+• اکنون به ۹۹ زبان
+• سریع‌تر و پایدارتر
+</fa-AF>
+<fa-IR>
+• صفحهٔ اصلی جدید و مرتب با منوی کناری برای همهٔ ابزارها
+• یابندهٔ فایل‌های تکراری مستقیم در صفحهٔ اصلی
+• ۲ تبلیغ کوتاه ببینید و ۲۰ دقیقه بدون تبلیغ استفاده کنید
+• اکنون به ۹۹ زبان
+• سریع‌تر و پایدارتر
+</fa-IR>
+<pl-PL>
+• Nowy, przejrzysty ekran główny z menu bocznym dla każdego narzędzia
+• Wyszukiwarka duplikatów bezpośrednio na ekranie głównym
+• Obejrzyj 2 krótkie reklamy i korzystaj 20 minut bez reklam
+• Teraz w 99 językach
+• Szybciej i stabilniej
+</pl-PL>
+<pt-BR>
+• Nova tela inicial limpa com menu lateral para cada ferramenta
+• Localizador de duplicados direto na tela inicial
+• Assista a 2 anúncios curtos e fique 20 minutos sem anúncios
+• Agora em 99 idiomas
+• Mais rápido e estável
+</pt-BR>
+<pt-PT>
+• Novo ecrã inicial limpo com menu lateral para cada ferramenta
+• Localizador de duplicados diretamente no ecrã inicial
+• Veja 2 anúncios curtos e fique 20 minutos sem anúncios
+• Agora em 99 idiomas
+• Mais rápido e estável
+</pt-PT>
+<pa>
+• ਹਰ ਟੂਲ ਲਈ ਸਾਈਡ ਮੀਨੂ ਵਾਲੀ ਨਵੀਂ ਸਾਫ਼ ਹੋਮ ਸਕ੍ਰੀਨ
+• ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਹੀ ਡੁਪਲੀਕੇਟ ਫ਼ਾਈਲ ਖੋਜਕ
+• 2 ਛੋਟੇ ਵਿਗਿਆਪਨ ਦੇਖੋ ਅਤੇ 20 ਮਿੰਟ ਵਿਗਿਆਪਨ-ਮੁਕਤ ਵਰਤੋ
+• ਹੁਣ 99 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ
+• ਹੋਰ ਤੇਜ਼ ਅਤੇ ਸਥਿਰ
+</pa>
+<ro>
+• Ecran principal nou și curat, cu meniu lateral pentru fiecare instrument
+• Căutare de duplicate direct din ecranul principal
+• Urmărește 2 reclame scurte pentru 20 de minute fără reclame
+• Acum în 99 de limbi
+• Mai rapidă și mai stabilă
+</ro>
+<rm>
+• Nov visur da partenza net cun menu lateral per mintga utensil
+• Tschertga da duplicats directamain sin il visur da partenza
+• Guarda 2 curtas reclamas per 20 minutas senza reclama
+• Ussa en 99 linguas
+• Pli spert e pli stabil
+</rm>
+<ru-RU>
+• Новый аккуратный главный экран с боковым меню для всех инструментов
+• Поиск дубликатов прямо на главном экране
+• Посмотрите 2 короткие рекламы и пользуйтесь 20 минут без рекламы
+• Теперь на 99 языках
+• Быстрее и стабильнее
+</ru-RU>
+<sr>
+• Нови чист почетни екран са бочним менијем за сваки алат
+• Проналажење дупликата директно на почетном екрану
+• Погледајте 2 кратка огласа за 20 минута без огласа
+• Сада на 99 језика
+• Брже и стабилније
+</sr>
+<si-LK>
+• සෑම මෙවලමකටම පැති මෙනුවක් සහිත නව පිරිසිදු මුල් තිරය
+• මුල් තිරයේම අනුපිටපත් ගොනු සොයන්නා
+• කෙටි දැන්වීම් 2ක් නරඹා මිනිත්තු 20ක් දැන්වීම් රහිතව භාවිත කරන්න
+• දැන් භාෂා 99කින්
+• වඩා වේගවත් සහ ස්ථාවර
+</si-LK>
+<sk>
+• Nová prehľadná domovská obrazovka s bočnou ponukou pre každý nástroj
+• Vyhľadávanie duplikátov priamo na domovskej obrazovke
+• Pozrite si 2 krátke reklamy a majte 20 minút bez reklám
+• Teraz v 99 jazykoch
+• Rýchlejšia a stabilnejšia
+</sk>
+<sl>
+• Nov pregleden začetni zaslon s stranskim menijem za vsa orodja
+• Iskanje dvojnikov neposredno na začetnem zaslonu
+• Oglejte si 2 kratka oglasa za 20 minut brez oglasov
+• Zdaj v 99 jezikih
+• Hitrejša in stabilnejša
+</sl>
+<es-419>
+• Nueva pantalla de inicio limpia con menú lateral para cada herramienta
+• Buscador de duplicados directo en la pantalla de inicio
+• Mira 2 anuncios cortos y disfruta 20 minutos sin anuncios
+• Ahora en 99 idiomas
+• Más rápida y estable
+</es-419>
+<es-ES>
+• Nueva pantalla de inicio limpia con menú lateral para cada herramienta
+• Buscador de duplicados directo en la pantalla de inicio
+• Mira 2 anuncios cortos y disfruta 20 minutos sin anuncios
+• Ahora en 99 idiomas
+• Más rápida y estable
+</es-ES>
+<es-US>
+• Nueva pantalla de inicio limpia con menú lateral para cada herramienta
+• Buscador de duplicados directo en la pantalla de inicio
+• Mira 2 anuncios cortos y disfruta 20 minutos sin anuncios
+• Ahora en 99 idiomas
+• Más rápida y estable
+</es-US>
+<sw>
+• Skrini mpya safi ya Nyumbani yenye menyu ya pembeni kwa kila zana
+• Kitafuta nakala za faili moja kwa moja kwenye skrini ya Nyumbani
+• Tazama matangazo 2 mafupi upate dakika 20 bila matangazo
+• Sasa kwa lugha 99
+• Kasi zaidi na imara zaidi
+</sw>
+<sv-SE>
+• Ny, ren startskärm med sidomeny för alla verktyg
+• Hitta dubbletter direkt från startskärmen
+• Titta på 2 korta annonser och få 20 minuter utan annonser
+• Nu på 99 språk
+• Snabbare och stabilare
+</sv-SE>
+<ta-IN>
+• ஒவ்வொரு கருவிக்கும் பக்க மெனுவுடன் புதிய சுத்தமான முகப்புத் திரை
+• முகப்புத் திரையிலேயே நகல் கோப்பு கண்டறிதல்
+• 2 சிறிய விளம்பரங்களைப் பார்த்து 20 நிமிடங்கள் விளம்பரமின்றிப் பயன்படுத்துங்கள்
+• இப்போது 99 மொழிகளில்
+• மேலும் வேகமாகவும் நிலையாகவும்
+</ta-IN>
+<te-IN>
+• ప్రతి టూల్‌కు సైడ్ మెనూతో కొత్త శుభ్రమైన హోమ్ స్క్రీన్
+• హోమ్ స్క్రీన్‌లోనే నకిలీ ఫైల్ ఫైండర్
+• 2 చిన్న ప్రకటనలు చూసి 20 నిమిషాలు ప్రకటనలు లేకుండా ఉపయోగించండి
+• ఇప్పుడు 99 భాషల్లో
+• మరింత వేగంగా, స్థిరంగా
+</te-IN>
+<th>
+• หน้าหลักใหม่ที่สะอาดตา พร้อมเมนูด้านข้างสำหรับทุกเครื่องมือ
+• ค้นหาไฟล์ซ้ำได้จากหน้าหลัก
+• ดูโฆษณาสั้น 2 รายการเพื่อใช้งานแบบไม่มีโฆษณา 20 นาที
+• รองรับ 99 ภาษาแล้ว
+• เร็วและเสถียรยิ่งขึ้น
+</th>
+<tr-TR>
+• Her araç için yan menüye sahip yeni, sade ana ekran
+• Kopya dosya bulucu doğrudan ana ekranda
+• 2 kısa reklam izleyin, 20 dakika reklamsız kullanın
+• Artık 99 dilde
+• Daha hızlı ve daha kararlı
+</tr-TR>
+<uk>
+• Новий охайний головний екран із бічним меню для всіх інструментів
+• Пошук дублікатів прямо на головному екрані
+• Перегляньте 2 короткі реклами й користуйтеся 20 хвилин без реклами
+• Тепер 99 мовами
+• Швидше й стабільніше
+</uk>
+<ur>
+• ہر ٹول کے لیے سائیڈ مینو کے ساتھ نئی صاف ہوم اسکرین
+• ہوم اسکرین پر ہی ڈپلیکیٹ فائل فائنڈر
+• 2 مختصر اشتہارات دیکھیں اور 20 منٹ بغیر اشتہار استعمال کریں
+• اب 99 زبانوں میں
+• زیادہ تیز اور مستحکم
+</ur>
+<vi>
+• Màn hình chính mới gọn gàng với menu bên cho mọi công cụ
+• Tìm tệp trùng lặp ngay trên màn hình chính
+• Xem 2 quảng cáo ngắn để dùng 20 phút không quảng cáo
+• Nay có 99 ngôn ngữ
+• Nhanh và ổn định hơn
+</vi>
+<zu>
+• Isikrini Sasekhaya esisha nesihlanzekile esinemenyu eseceleni yawo wonke amathuluzi
+• Umtholi wamafayela aphindwe kabili esikrinini Sasekhaya
+• Buka izikhangiso ezimfushane ezi-2 ukuze uthole imizuzu engama-20 ngaphandle kwezikhangiso
+• Manje ngezilimi ezingama-99
+• Kuyashesha futhi kuzinzile
+</zu>
