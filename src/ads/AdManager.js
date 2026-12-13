@@ -30,7 +30,9 @@ const TEST = {
   REWARDED_INTERSTITIAL: TestIds.REWARDED_INTERSTITIAL || 'ca-app-pub-3940256099942544/5354046379',
 };
 
-export const AD_UNITS = __DEV__ ? TEST : PROD;
+// Test ads in development, and in local test builds made with EXPO_PUBLIC_TEST_ADS=1 (never set it for Play uploads)
+export const USE_TEST_ADS = __DEV__ || process.env.EXPO_PUBLIC_TEST_ADS === '1';
+export const AD_UNITS = USE_TEST_ADS ? TEST : PROD;
 
 // ---------------------------------------------------------------------------
 // Frequency rules (kept user-friendly: better ratings = more installs = more revenue)
@@ -41,8 +43,8 @@ const RULES = {
   navEvery: 6, // folder/category opens before an interstitial is considered
   appOpenMinBackgroundMs: 30 * 1000, // app must be in background >= 30s to show app open on return
   appOpenExpiryMs: 4 * 60 * 60 * 1000, // Google: app open ads expire after 4 hours
-  adFreeRewardMs: 60 * 60 * 1000, // reward: 1 hour without ads
-  adsRequired: 3, // rewarded ads to watch to earn the ad-free hour
+  adFreeRewardMs: 20 * 60 * 1000, // reward: 20 minutes without ads
+  adsRequired: 2, // rewarded ads to watch to earn the ad-free time
   progressKeepMs: 15 * 60 * 1000, // partial progress is kept this long
 };
 

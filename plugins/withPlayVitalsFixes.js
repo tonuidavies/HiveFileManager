@@ -6,6 +6,7 @@ const {
   withDangerousMod,
   withAndroidStyles,
   withAndroidManifest,
+  withAppBuildGradle,
 } = require('expo/config-plugins');
 const fs = require('fs');
 const path = require('path');
@@ -32,6 +33,17 @@ module.exports = function withPlayVitalsFixes(config) {
   config = withGradleProperties(config, (c) => {
     setProp(c.modResults, 'android.enableMinifyInReleaseBuilds', 'true');
     setProp(c.modResults, 'android.enableShrinkResourcesInReleaseBuilds', 'true');
+    setProp(c.modResults, 'android.enableR8.fullMode', 'true');
+    return c;
+  });
+
+  // "proguard-android.txt" contains -dontoptimize, so R8 only shrinks and never optimizes
+  // (Play Console: "Improve your app's memory and performance with R8 optimization").
+  config = withAppBuildGradle(config, (c) => {
+    c.modResults.contents = c.modResults.contents.replace(
+      /getDefaultProguardFile\(\s*["']proguard-android\.txt["']\s*\)/g,
+      'getDefaultProguardFile("proguard-android-optimize.txt")'
+    );
     return c;
   });
 

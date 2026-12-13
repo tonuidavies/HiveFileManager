@@ -130,7 +130,7 @@ const styles = StyleSheet.create({
   headerTitle: { color: '#fff', fontSize: 20, fontWeight: '700' },
   headerSub: { color: 'rgba(255,255,255,0.8)', fontSize: 12, marginTop: 1 },
   section: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 22, marginBottom: 10, paddingHorizontal: 16 },
-  sectionCompact: { marginTop: 12, marginBottom: 6 },
+  sectionCompact: { marginTop: 18, marginBottom: 8 },
   sectionTitle: { fontSize: 17, fontWeight: '700' },
   sectionAction: { fontSize: 13, fontWeight: '700' },
   empty: { alignItems: 'center', justifyContent: 'center', padding: 36, flex: 1 },

@@ -3,6 +3,9 @@ import { FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View
 import { GradientHeader, Icon, IconButton, SectionTitle } from '../components/UI';
 import { FileIcon } from '../components/FileItems';
 import BannerSlot from '../ads/BannerSlot';
+import RatingCard from '../components/RatingCard';
+import AdFreeCard from '../components/AdFreeCard';
+import SideMenu from '../components/SideMenu';
 import { useAdState } from '../ads/useAds';
 import { useAdFreeFlow } from '../ads/useAdFree';
 import { useTheme } from '../theme';
@@ -39,11 +42,10 @@ export default function HomeScreen() {
   const [storage, setStorage] = useState(() => FS.storageInfo());
   const [summary, setSummary] = useState(cachedSummary);
   const [refreshing, setRefreshing] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
   const [quick, setQuick] = useState(QUICK.slice(0, 5));
   const lastLoad = useRef(0);
-  // Fit-to-screen: the "Recent files" strip only shows if it fits without scrolling
-  const [viewH, setViewH] = useState(0);
-  const [baseH, setBaseH] = useState(0);
 
   const load = useCallback(async (force) => {
     if (!force && Date.now() - lastLoad.current < 4000) return;
@@ -106,29 +108,30 @@ export default function HomeScreen() {
   };
 
   const adAvailable = adsReady && !adFree;
-  const RECENT_H = 150;
-  const showRecent = recent.length > 0 && viewH > 0 && baseH > 0 && viewH - baseH >= RECENT_H;
+  const showRecent = recent.length > 0;
+
+  // Each cluster shows its most-used items; "See all" opens the rest.
+  const openCategory = (key) =>
+    key === 'downloads' ? nav.push('browser', { path: FS.ROOT + '/Download' }) : nav.push('category', { category: key });
+  const showAllCategories = () =>
+    ui.sheet({
+      title: tx('categories'),
+      actions: CATEGORIES.map((c) => ({ label: tx(c.labelKey), icon: c.icon, onPress: () => openCategory(c.key) })),
+    });
 
   return (
     <View style={{ flex: 1, backgroundColor: t.bg }}>
       <ScrollView
-        onLayout={(e) => setViewH(e.nativeEvent.layout.height)}
-        contentContainerStyle={{ paddingBottom: 8 }}
+        contentContainerStyle={{ paddingBottom: 16 }}
         refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={[t.brand]} progressBackgroundColor={t.card} />}
         showsVerticalScrollIndicator={false}
       >
-        <View onLayout={(e) => setBaseH(e.nativeEvent.layout.height)}>
         <GradientHeader
           compact
           title={tx('app_short')}
-          left={
-            <View style={styles.brandMark}>
-              <Icon name="hexagon-multiple" size={24} color="#fff" />
-            </View>
-          }
+          left={<IconButton name="menu" color="#fff" onPress={() => setMenuOpen(true)} />}
           right={
             <View style={{ flexDirection: 'row' }}>
-              {adAvailable ? <IconButton name="gift-outline" color="#fff" onPress={askAdFree} /> : null}
               <IconButton name="magnify" color="#fff" onPress={() => nav.push('search', {})} />
               <IconButton name="cog-outline" color="#fff" onPress={() => nav.push('settings', {})} />
             </View>
@@ -161,15 +164,15 @@ export default function HomeScreen() {
         </GradientHeader>
 
         {/* Categories (2 rows) */}
-        <SectionTitle compact title={tx('categories')} />
-        <View style={styles.grid}>
-          {CATEGORIES.map((c) => {
+        <SectionTitle compact title={tx('categories')} action={tx('see_all')} onAction={showAllCategories} />
+        <View style={[styles.grid, { backgroundColor: t.card, borderColor: t.border }]}>
+          {CATEGORIES.slice(0, 4).map((c) => {
             const info = cats[c.key];
             return (
               <Pressable
                 key={c.key}
                 style={({ pressed }) => [styles.catTile, pressed && { opacity: 0.7 }]}
-                onPress={() => (c.key === 'downloads' ? nav.push('browser', { path: FS.ROOT + '/Download' }) : nav.push('category', { category: c.key }))}
+                onPress={() => openCategory(c.key)}
               >
                 <View style={[styles.catIcon, { backgroundColor: c.color + '1F' }]}>
                   <Icon name={c.icon} size={24} color={c.color} />
@@ -185,30 +188,27 @@ export default function HomeScreen() {
           })}
         </View>
 
-        {/* Quick access */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={{ marginTop: 6 }}>
-          {quick.map((q) => (
-            <Pressable
-              key={q.label}
-              onPress={() => nav.push('browser', { path: FS.ROOT + q.path })}
-              style={[styles.chip, { backgroundColor: t.card, borderColor: t.border }]}
-            >
-              <Icon name={q.icon} size={16} color={t.brand} />
-              <Text style={[styles.chipText, { color: t.text }]}>{q.labelKey ? tx(q.labelKey) : q.label}</Text>
-            </Pressable>
-          ))}
-        </ScrollView>
+        {/* Duplicate finder */}
+        <Pressable
+          onPress={() => nav.push('duplicates', {})}
+          style={({ pressed }) => [styles.dup, { backgroundColor: t.card, borderColor: t.border }, pressed && { opacity: 0.8 }]}
+        >
+          <View style={[styles.dupIcon, { backgroundColor: '#EC48991F' }]}>
+            <Icon name="content-duplicate" size={24} color="#EC4899" />
+          </View>
+          <View style={{ flex: 1 }}>
+            <Text style={[styles.dupTitle, { color: t.text }]} numberOfLines={1}>
+              {tx('dup_banner_title')}
+            </Text>
+            <Text style={[styles.dupSub, { color: t.sub }]} numberOfLines={2}>
+              {tx('dup_banner_text')}
+            </Text>
+          </View>
+          <Icon name="chevron-right" size={22} color={t.faint} />
+        </Pressable>
 
-        {/* Tools: one row */}
-        <View style={styles.tools}>
-          <Tool icon="broom" color="#10B981" label={tx('tool_cleaner')} onPress={() => nav.push('cleaner', {})} />
-          <Tool icon="content-duplicate" color="#EC4899" label={tx('tool_duplicates')} onPress={() => nav.push('duplicates', {})} />
-          <Tool icon="trash-can-outline" color="#64748B" label={tx('tool_trash')} onPress={() => nav.push('trash', {})} />
-          <Tool icon="star-outline" color="#F5B83D" label={tx('favorites')} onPress={showFavorites} />
-          <Tool icon="clock-outline" color={t.brand} label={tx('recent')} onPress={() => nav.push('category', { category: 'recent' })} />
-        </View>
-
-        </View>
+        {/* Remove ads offer (2 short videos -> 20 min ad-free) */}
+        <AdFreeCard style={styles.adFree} />
 
         {/* Recent files */}
         {showRecent ? (
@@ -225,9 +225,9 @@ export default function HomeScreen() {
                 <Pressable
                   onPress={() => actions.openItem(item, recent)}
                   onLongPress={() => actions.showMore(item, { showInFolder: true })}
-                  style={[styles.recent, { backgroundColor: t.card }]}
+                  style={[styles.recent, { backgroundColor: t.card, borderColor: t.border }]}
                 >
-                  <FileIcon item={item} size={76} rounded={12} />
+                  <FileIcon item={item} size={72} rounded={12} />
                   <Text style={[styles.recentName, { color: t.text }]} numberOfLines={1}>
                     {item.name}
                   </Text>
@@ -238,28 +238,50 @@ export default function HomeScreen() {
           </>
         ) : null}
 
+        {/* Rate us: stays until tapped */}
+        <RatingCard style={styles.rating} />
       </ScrollView>
-      {focused ? <BannerSlot /> : null}
+      {focused ? <BannerSlot collapsible /> : null}
+      <SideMenu
+        visible={menuOpen}
+        onClose={closeMenu}
+        title={tx('app_short')}
+        sections={[
+          {
+            title: tx('tools'),
+            items: [
+              { label: tx('tool_cleaner'), icon: 'broom', color: '#10B981', onPress: () => nav.push('cleaner', {}) },
+              { label: tx('tool_duplicates'), icon: 'content-duplicate', color: '#EC4899', onPress: () => nav.push('duplicates', {}) },
+              { label: tx('tool_trash'), icon: 'trash-can-outline', color: '#64748B', onPress: () => nav.push('trash', {}) },
+              { label: tx('favorites'), icon: 'star-outline', color: '#F5B83D', onPress: showFavorites },
+              { label: tx('recent'), icon: 'clock-outline', onPress: () => nav.push('category', { category: 'recent' }) },
+            ],
+          },
+          {
+            title: tx('quick_access'),
+            items: quick.map((q) => ({ label: q.labelKey ? tx(q.labelKey) : q.label, icon: q.icon, onPress: () => nav.push('browser', { path: FS.ROOT + q.path }) })),
+          },
+          {
+            title: tx('categories'),
+            items: CATEGORIES.slice(4).map((c) => ({ label: tx(c.labelKey), icon: c.icon, color: c.color, onPress: () => openCategory(c.key) })),
+          },
+          {
+            title: tx('more'),
+            items: [
+              ...(adAvailable ? [{ label: tx('adfree_go'), icon: 'gift-outline', color: '#EC4899', onPress: askAdFree }] : []),
+              { label: tx('settings'), icon: 'cog-outline', color: '#64748B', onPress: () => nav.push('settings', {}) },
+            ],
+          },
+        ]}
+      />
     </View>
-  );
-}
-
-function Tool({ icon, color, label, onPress }) {
-  const t = useTheme();
-  return (
-    <Pressable onPress={onPress} style={({ pressed }) => [styles.tool, { backgroundColor: t.card }, pressed && { opacity: 0.8 }]}>
-      <Icon name={icon} size={22} color={color} />
-      <Text style={[styles.toolText, { color: t.text }]} numberOfLines={1}>
-        {label}
-      </Text>
-    </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
   brandMark: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   storageCard: {
-    marginHorizontal: 14,
+    marginHorizontal: 16,
     marginTop: 2,
     marginBottom: 10,
     borderRadius: 16,
@@ -278,18 +300,25 @@ const styles = StyleSheet.create({
   storageFree: { color: 'rgba(255,255,255,0.92)', fontSize: 12, fontWeight: '600' },
   cleanPill: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', paddingHorizontal: 10, paddingVertical: 5, borderRadius: 16 },
   cleanText: { fontWeight: '700', fontSize: 12, marginLeft: 4 },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 8 },
-  catTile: { width: '25%', alignItems: 'center', paddingVertical: 4 },
-  catIcon: { width: 42, height: 42, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', marginHorizontal: 16, paddingVertical: 8, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth },
+  catTile: { width: '25%', alignItems: 'center', paddingVertical: 8, paddingHorizontal: 2 },
+  catIcon: { width: 46, height: 46, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
   catLabel: { fontSize: 12, fontWeight: '600', marginTop: 5 },
   catMeta: { fontSize: 10, marginTop: 1 },
   chips: { paddingHorizontal: 12 },
-  chip: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 12, height: 34, borderRadius: 17, marginHorizontal: 4, borderWidth: StyleSheet.hairlineWidth },
+  chip: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14, height: 36, borderRadius: 18, marginHorizontal: 4, borderWidth: StyleSheet.hairlineWidth },
   chipText: { marginLeft: 6, fontSize: 13, fontWeight: '600' },
-  tools: { flexDirection: 'row', paddingHorizontal: 12, marginTop: 10 },
-  tool: { flex: 1, marginHorizontal: 4, borderRadius: 14, height: 56, alignItems: 'center', justifyContent: 'center' },
-  toolText: { fontSize: 11, fontWeight: '700', marginTop: 4 },
-  recent: { width: 92, padding: 8, borderRadius: 16, marginHorizontal: 4 },
+  tools: { flexDirection: 'row', paddingHorizontal: 11 },
+  tool: { flex: 1, margin: 5, flexDirection: 'row', alignItems: 'center', borderRadius: 16, borderWidth: StyleSheet.hairlineWidth, paddingHorizontal: 12, height: 60 },
+  toolIcon: { width: 36, height: 36, borderRadius: 12, alignItems: 'center', justifyContent: 'center', marginRight: 10 },
+  toolText: { flex: 1, fontSize: 14, fontWeight: '700' },
+  recent: { width: 96, padding: 8, borderRadius: 16, marginHorizontal: 4, borderWidth: StyleSheet.hairlineWidth },
+  rating: { marginHorizontal: 16, marginTop: 20 },
+  adFree: { marginHorizontal: 16, marginTop: 16 },
+  dup: { flexDirection: 'row', alignItems: 'center', marginHorizontal: 16, marginTop: 16, padding: 14, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth },
+  dupIcon: { width: 46, height: 46, borderRadius: 15, alignItems: 'center', justifyContent: 'center', marginRight: 12 },
+  dupTitle: { fontSize: 15, fontWeight: '700' },
+  dupSub: { fontSize: 12, marginTop: 2, lineHeight: 16 },
   recentName: { fontSize: 11, fontWeight: '600', marginTop: 6 },
   recentMeta: { fontSize: 10, marginTop: 1 },
 });

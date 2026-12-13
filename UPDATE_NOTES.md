@@ -57,3 +57,28 @@ If something crashes only in release, run `adb logcat | findstr "ClassNotFound N
 - Strings live in `src/i18n/locales/*.js` (English is the source). To add a language: copy `en.js`, translate, then register it in `src/i18n/index.js` (`DICTS` + `LANGUAGES`).
 - Plural forms use `key_one` / `key_other` (and `_few` / `_many` for Russian) with `t(key, { count })`.
 - Right-to-left languages (Arabic, Hebrew) are not included: they need RTL layout testing first.
+
+---
+
+# 3.2.0 – what changed
+
+## Play Console "Take action" items
+- **Bitmap downsampling**: video/audio thumbnail artwork is now decoded with `inSampleSize` (two-pass `BitmapFactory` decode, RGB_565) instead of full resolution (`HiveStorageModule.kt` → `decodeSampled`).
+- **R8 optimization**: release builds now use `proguard-android-optimize.txt` (the old `proguard-android.txt` contains `-dontoptimize`) and R8 full mode. Applied by `plugins/withPlayVitalsFixes.js` on every prebuild.
+- The "Release name: local" tag means Play measured a locally built bundle; the fixes show after the next upload is measured.
+
+## Home screen
+- Even 16 dp margins, categories in one card, equal tool tiles with a "Tools" title, recent files always shown.
+- **Rating card**: 5 stars on Home. Tapping a star opens Google Play's in-app review sheet (`expo-store-review`), so the user rates without leaving the app. The card stays until tapped, then never shows again.
+  Note: Google decides whether the sheet actually appears (quota); it never appears in sideloaded builds — test with an Internal testing track install.
+- **Collapsible banner** on Home (`BannerSlot collapsible`), expanded at most once every 3 minutes.
+
+## Localization
+- 99 languages. All except the original nine are machine-translated (script-generated from `en.js`); missing keys fall back to English.
+- Right-to-left languages (Arabic, Persian, Urdu, Hebrew…) show translated text but the layout stays left-to-right.
+
+## Local test APK with test ads
+```
+$env:EXPO_PUBLIC_TEST_ADS="1"; cd android; .\gradlew assembleRelease
+```
+Never set `EXPO_PUBLIC_TEST_ADS` for Play Store builds (EAS production builds don't).

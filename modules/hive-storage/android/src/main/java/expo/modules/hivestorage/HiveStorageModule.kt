@@ -579,7 +579,7 @@ class HiveStorageModule : Module() {
       retriever.setDataSource(path)
       var bmp: Bitmap? = null
       val art = retriever.embeddedPicture
-      if (art != null) bmp = BitmapFactory.decodeByteArray(art, 0, art.size)
+      if (art != null) bmp = decodeSampled(art, 320)
       if (bmp == null) {
         bmp = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) {
           retriever.getScaledFrameAtTime(1_000_000L, MediaMetadataRetriever.OPTION_CLOSEST_SYNC, 320, 320)
@@ -600,6 +600,20 @@ class HiveStorageModule : Module() {
         // ignore
       }
     }
+  }
+
+  /** Decodes embedded artwork at (roughly) the needed size instead of full resolution. */
+  private fun decodeSampled(bytes: ByteArray, max: Int): Bitmap? {
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
+    if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+    var sample = 1
+    while (bounds.outWidth / (sample * 2) >= max && bounds.outHeight / (sample * 2) >= max) sample *= 2
+    val opts = BitmapFactory.Options().apply {
+      inSampleSize = sample
+      inPreferredConfig = Bitmap.Config.RGB_565
+    }
+    return BitmapFactory.decodeByteArray(bytes, 0, bytes.size, opts)
   }
 
   private fun scaleDown(bmp: Bitmap, max: Int): Bitmap {
